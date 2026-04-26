@@ -1,0 +1,57 @@
+# =====================================================================
+# Power BI / PBIP / PBIR — arquivos que NÃO devem ir pro Git
+# =====================================================================
+
+# Lock files do Power BI Desktop (criados ao abrir um .pbip)
+*.pbi.lock
+*.pbixproj.json
+.pbi/
+.pbi.local/
+
+# Caches da Mashup engine
+**/Mashup/Package/*.zip
+**/cache.abf
+
+# Configurações locais sensíveis (gateway, credenciais persistidas)
+localSettings.json
+**/localSettings.json
+**/.localSettings/
+
+# Arquivos antigos (binário PBIX) — se aparecerem, é regressão de formato
+*.pbix
+*.pbit
+
+# Backups gerados pelo Desktop
+*.bak
+*~
+
+# Tabular Editor / DAX Studio
+*.bim.bak
+*.daxquery
+.tabulareditor/
+
+# =====================================================================
+# Sistema operacional / IDE
+# =====================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================================================
+# Secrets — nunca commitar
+# =====================================================================
+*.pat
+*.token
+secrets.json
+.env
+.env.local
+
+# =====================================================================
+# Outputs/logs/temporários
+# =====================================================================
+*.log
+*.tmp
+exports/
